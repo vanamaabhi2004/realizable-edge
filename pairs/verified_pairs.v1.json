@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "polymarket_venue": "us",
+  "generated_note": "Hand-filled. One object per candidate pair. Nothing reaches the funnel unless status == VERIFIED. See PREREGISTRATION.md section 2.",
+  "pairs": [
+    {
+      "pair_id": "EXAMPLE_TEMPLATE_DELETE_ME",
+      "status": "REJECTED",
+      "category": "economic",
+
+      "blocking": {
+        "underlying_event": {
+          "kalshi": "US CPI year-over-year change, August 2026 reference month",
+          "polymarket": "US CPI year-over-year change, August 2026 reference month",
+          "match": true
+        },
+        "metric": {
+          "kalshi": "headline CPI-U, NSA, YoY",
+          "polymarket": "headline CPI-U, NSA, YoY",
+          "match": true
+        },
+        "threshold": {
+          "kalshi": "3.0",
+          "polymarket": "3.0",
+          "match": true
+        },
+        "comparator": {
+          "kalshi": "greater_than_or_equal",
+          "polymarket": "greater_than",
+          "match": false
+        },
+        "observation_period": {
+          "kalshi": "2026-08-01/2026-08-31 (BLS reference month, US Eastern)",
+          "polymarket": "2026-08-01/2026-08-31 (BLS reference month, US Eastern)",
+          "match": true
+        },
+        "resolution_source": {
+          "kalshi": "US Bureau of Labor Statistics, CPI news release",
+          "polymarket": "US Bureau of Labor Statistics, CPI news release",
+          "match": true
+        },
+        "settlement_time": {
+          "kalshi": "2026-09-10T12:30:00Z",
+          "polymarket": "2026-09-10T12:30:00Z",
+          "match": true
+        }
+      },
+
+      "advisory_failures": ["revision_policy"],
+
+      "kalshi": {
+        "ticker": "KXCPIYOY-26AUG-T3.0",
+        "rulebook_version": "2026-07-14",
+        "fee_multiplier_taker": "1",
+        "fee_multiplier_maker": "0",
+        "yes_token": "yes",
+        "no_token": "no"
+      },
+
+      "polymarket": {
+        "venue": "us",
+        "condition_id": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "yes_asset_id": "000000000000000000000000000000000000000000000000000000000000000000",
+        "no_asset_id": "111111111111111111111111111111111111111111111111111111111111111111",
+        "fee_coefficient_taker": "0.06",
+        "fee_coefficient_maker": "-0.0125"
+      },
+
+      "live_windows": [],
+
+      "verified_by": "manual",
+      "verified_at": "2026-08-15T00:00:00Z",
+      "reason_code": "COMPARATOR_MISMATCH",
+      "notes": "Template row demonstrating a REJECTED pair. Kalshi asks '3.0% or higher'; Polymarket asks 'exceeds 3.0%'. These are different contracts at the boundary. Delete this row before recording begins."
+    }
+  ]
+}
